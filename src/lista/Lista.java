@@ -27,6 +27,20 @@ public class Lista {
         return tamanho;
     }
 
+    public Produto primeiro(){
+        if(inicio == null){
+            return null;
+        }
+        return inicio.getProduto();
+    }
+
+    public Produto ultimo(){
+        if(aux == null){
+            return null;
+        }
+        return aux.getProduto();
+    }
+
     public void inserir(Produto produto) {
         if (vazia()) {
             inicio = new No(produto);
